@@ -1,17 +1,25 @@
 When you are done with testing and ready to publish the API in the SwaggerHub Registry. To do this:
 
-1. Right-click the corresponding project in the Navigator and select **Export Swagger/OpenAPI Definition**.
+1. Right-click the needed definition in the Navigator panel and select **Publish to SwaggerHub**.
 
-2. In the subsequent dialog, specify the API parameters for publishing:
+2. In the subsequent dialog, specify the export parameters:
 
-  * **APIs** - The APIs you want to export to the definition file.
+  * **Login** - Your SwaggerHub account login.
   
-  * **Version** - The version of the definition.
+  * **Password** - Your SwaggerHub account password.
   
-  * **Format** - The output file format: *json*, *yaml*, or *xml*.
+  * **Owner** - The name of the API owner (user or organization).
   
-  * **Target File** - The output directory of the resulting definition file.
+  * **Unique API name** - The name of the API. The name should be 3 to 60 character long, must start and end with a letter or digit, and can have the *A..Z a..z 0..9 - _ .* characters.
   
-  ![Exporting a definition](/SmartBear/readyapi-swaggerhub-plugin/wiki/images/export-definition.png)
+  * **Version** - The API version. For example: *1.0*, *1.0.0*, *1.0b5*, *beta*.
+  
+  * **OAS Version** - The format for the created API: *Swagger 2.0* or *OpenAPI 3.0*.
+  
+  * **Remember credentials** - Whether to save the entered credentials for future exports.
+  
+  * **Private** - Whether to make the API private.
+  
+  ![Exporting a definition](/SmartBear/readyapi-swaggerhub-plugin/wiki/images/publish-to-swagger-hub.png)
 
 3. Click **OK**.
