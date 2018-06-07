@@ -1,4 +1,4 @@
-After you modify and test an API in ReadyAPI, you can export it from a project to the SwaggerHub Registry. 
+After you modify and test an API in ReadyAPI, you can export it from your project to the SwaggerHub Registry. 
 
 To publish an API to SwaggerHub:
 
@@ -6,17 +6,17 @@ To publish an API to SwaggerHub:
 
 2. In the subsequent dialog, specify the export parameters:
 
-  * **Login** - Your SwaggerHub user user name.
+  * **Login** - Your SwaggerHub user name.
   
   * **Password** - Your SwaggerHub password.
   
-  * **Owner** - The name of the API owner (user or organization).
+  * **Owner** - The name of the API owner (a user or an organization).
   
-  * **Unique API name** - The name of the API. The name should be 3 to 60 character long, must start and end with a letter or digit, and can have the *A..Z a..z 0..9 - _ .* characters.
+  * **Unique API name** - The name of the API. The name must be 3 to 60 characters long, must start and end with a letter or digit, and can have the *A..Z a..z 0..9 - _ .* characters.
   
   * **Version** - The API version. For example: *1.0*, *1.0.0*, *1.0b5*, *beta*.
   
-  * **OAS Version** - The format for the created API: *Swagger 2.0* or *OpenAPI 3.0*.
+  * **OAS Version** - The format of the created API: *Swagger 2.0* or *OpenAPI 3.0*.
   
   * **Remember credentials** - Whether to save the entered credentials for future exports.
   
