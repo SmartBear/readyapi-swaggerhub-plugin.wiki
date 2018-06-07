@@ -12,7 +12,7 @@ To publish an API to SwaggerHub:
   
   * **Owner** - The name of the API owner (a user or an organization).
   
-  * **Unique API name** - The name of the API. The name must be 3 to 60 characters long, must start and end with a letter or digit, and can have the *A..Z a..z 0..9 - _ .* characters.
+  * **Unique API name** - The name of the API. The name must be 3 to 60 characters long, start and end with a letter or digit, and can have the *A..Z a..z 0..9 - _ .* characters.
   
   * **Version** - The API version. For example: *1.0*, *1.0.0*, *1.0b5*, *beta*.
   
