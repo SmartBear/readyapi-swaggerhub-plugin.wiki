@@ -1,6 +1,6 @@
 # SwaggerHub ReadyAPI Plugin
 
-SwaggerHub ReadyAPI plugin integrates with [ReadyAPI](https://smartbear.com/product/ready-api/overview/) and [SwaggerHub](https://swagger.io/tools/swaggerhub/) and can be used to:
+SwaggerHub plugin for [ReadyAPI](https://smartbear.com/product/ready-api/overview/) lets you to integrate ReadyAPI and [SwaggerHub](https://swagger.io/tools/swaggerhub/). You will be able to --
 
-* Import an OpenAPI (Swagger) definition from SwaggerHub to an existing ReadyAPI project.
-* Publish an API from a ReadyAPI project to SwaggerHub.
+* Import an OpenAPI (Swagger) definition from SwaggerHub to a ReadyAPI project.
+* Publish an API from ReadyAPI to SwaggerHub.
