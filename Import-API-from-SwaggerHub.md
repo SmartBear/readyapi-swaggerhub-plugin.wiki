@@ -10,7 +10,7 @@ There are two ways to import an OpenAPI (Swagger) definition from SwaggerHub:
 
 To create a new project based on an OpenAPI definition, follow these steps:
 
-1. Select **File > New Project** from the main menu.
+1. In ReadyAPI, select **File > New Project** from the main menu.
 
   ![Creating new project](/SmartBear/readyapi-swaggerhub-plugin/wiki/images/new-project.png)
   
@@ -36,7 +36,7 @@ To create a new project based on an OpenAPI definition, follow these steps:
 
 To import an OpenAPI definition to an existing project, follow these steps:
 
-1. Right-click the needed project in the **Navigator** panel and select **Import Swagger/OpenAPI Definition**.
+1. Right-click the needed project in the ReadyAPI Navigator panel and select **Import Swagger/OpenAPI Definition**.
 
 2. In the subsequent dialog, set the following options:
 
@@ -52,7 +52,7 @@ To import an OpenAPI definition to an existing project, follow these steps:
 
 To import a private OpenAPI definition from SwaggerHub, follow these steps:
 
-1. Right-click a project in the **Navigator** panel and select **Import From SwaggerHub**.
+1. Right-click a project in the ReadyAPI Navigator panel and select **Import From SwaggerHub**.
 
 2. Log in to your SwaggerHub account by entering the account credentials to the **Loging** and **Password** fields.
   

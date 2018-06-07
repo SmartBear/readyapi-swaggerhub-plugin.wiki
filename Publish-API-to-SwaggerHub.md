@@ -2,7 +2,7 @@ After you modify and test an API in ReadyAPI, you can export it from your projec
 
 To publish an API to SwaggerHub:
 
-1. Right-click the needed definition in the Navigator panel and select **Publish to SwaggerHub**.
+1. In the ReadyAPI Navigator panel, right-click the needed definition and select **Publish to SwaggerHub**.
 
 2. In the subsequent dialog, specify the export parameters:
 
