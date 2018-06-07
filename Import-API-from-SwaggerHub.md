@@ -1,4 +1,4 @@
-You can import an OpenAPI (Swagger) definition from SwaggerHub to use them in functional, load, and security tests or as the basis for creating virtual APIs.
+You can import an OpenAPI (Swagger) definitions from SwaggerHub to ReadyAPI projects to use them in functional, load, and security tests or as the basis for creating virtual APIs.
 
 There are two ways to import an OpenAPI (Swagger) definition from SwaggerHub:
 

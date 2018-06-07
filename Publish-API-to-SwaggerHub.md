@@ -1,12 +1,14 @@
-When you are done with testing and ready to publish the API in the SwaggerHub Registry. To do this:
+After you modify and test an API in ReadyAPI, you can export it from a project to the SwaggerHub Registry. 
+
+To publish an API to SwaggerHub:
 
 1. Right-click the needed definition in the Navigator panel and select **Publish to SwaggerHub**.
 
 2. In the subsequent dialog, specify the export parameters:
 
-  * **Login** - Your SwaggerHub account login.
+  * **Login** - Your SwaggerHub user user name.
   
-  * **Password** - Your SwaggerHub account password.
+  * **Password** - Your SwaggerHub password.
   
   * **Owner** - The name of the API owner (user or organization).
   
